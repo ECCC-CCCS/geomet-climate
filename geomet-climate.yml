@@ -611,6 +611,14 @@ layer_templates:
     styles:
     - mapserv/class/precip_anomaly.json
 
+  precip_anomaly_mm: &template_precip_anomaly_mm
+    type: RASTER
+    classgroup: PRECIP-ANOMALY-MM
+    name_en: Total precipitation anomaly (mm)
+    name_fr: Anomalie de précipitation totale (mm)
+    styles:
+    - mapserv/class/precip_anomaly_mm.json
+
   precip_absolute: &template_precip_absolute
     type: RASTER
     classgroup: PRECIPITATION
@@ -9948,7 +9956,7 @@ layers:
     num_bands: 1032
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -9957,7 +9965,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -9966,7 +9974,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -9975,7 +9983,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -9984,7 +9992,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -9993,7 +10001,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10002,7 +10010,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10011,7 +10019,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10020,7 +10028,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10029,7 +10037,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10038,7 +10046,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10047,7 +10055,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10056,7 +10064,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10065,7 +10073,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10074,7 +10082,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2021-2050_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10083,7 +10091,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -10092,7 +10100,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -10101,7 +10109,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -10110,7 +10118,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10119,7 +10127,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10128,7 +10136,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10137,7 +10145,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10146,7 +10154,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10155,7 +10163,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10164,7 +10172,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10173,7 +10181,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10182,7 +10190,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10191,7 +10199,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10200,7 +10208,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10209,7 +10217,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2041-2070_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10218,7 +10226,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -10227,7 +10235,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -10236,7 +10244,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -10245,7 +10253,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10254,7 +10262,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10263,7 +10271,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10272,7 +10280,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10281,7 +10289,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10290,7 +10298,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10299,7 +10307,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10308,7 +10316,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10317,7 +10325,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10326,7 +10334,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct10_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10335,7 +10343,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct50_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10344,7 +10352,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP126_PrecipAnomaly-Pct90_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp126
     filename: 2071-2100_ECCC_CanDCSU6-SSP126_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10353,7 +10361,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -10362,7 +10370,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -10371,7 +10379,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -10380,7 +10388,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10389,7 +10397,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10398,7 +10406,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10407,7 +10415,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10416,7 +10424,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10425,7 +10433,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10434,7 +10442,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10443,7 +10451,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10452,7 +10460,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10461,7 +10469,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10470,7 +10478,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10479,7 +10487,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2021-2050_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10488,7 +10496,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -10497,7 +10505,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -10506,7 +10514,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -10515,7 +10523,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10524,7 +10532,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10533,7 +10541,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10542,7 +10550,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10551,7 +10559,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10560,7 +10568,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10569,7 +10577,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10578,7 +10586,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10587,7 +10595,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10596,7 +10604,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10605,7 +10613,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10614,7 +10622,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2041-2070_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10623,7 +10631,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -10632,7 +10640,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -10641,7 +10649,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -10650,7 +10658,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10659,7 +10667,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10668,7 +10676,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10677,7 +10685,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10686,7 +10694,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10695,7 +10703,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10704,7 +10712,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10713,7 +10721,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10722,7 +10730,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10731,7 +10739,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct10_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10740,7 +10748,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct50_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10749,7 +10757,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP245_PrecipAnomaly-Pct90_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp245
     filename: 2071-2100_ECCC_CanDCSU6-SSP245_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10758,7 +10766,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -10767,7 +10775,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -10776,7 +10784,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2021-2050_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -10785,7 +10793,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10794,7 +10802,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10803,7 +10811,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2021-2050_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10812,7 +10820,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10821,7 +10829,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10830,7 +10838,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2021-2050_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10839,7 +10847,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10848,7 +10856,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10857,7 +10865,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2021-2050_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10866,7 +10874,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10875,7 +10883,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10884,7 +10892,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2021-2050_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2021-2050_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
@@ -10893,7 +10901,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -10902,7 +10910,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -10911,7 +10919,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2041-2070_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -10920,7 +10928,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10929,7 +10937,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10938,7 +10946,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2041-2070_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -10947,7 +10955,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10956,7 +10964,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10965,7 +10973,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2041-2070_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -10974,7 +10982,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10983,7 +10991,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -10992,7 +11000,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2041-2070_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -11001,7 +11009,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -11010,7 +11018,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -11019,7 +11027,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2041-2070_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2041-2070_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
@@ -11028,7 +11036,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y.nc
@@ -11037,7 +11045,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y.nc
@@ -11046,7 +11054,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2071-2100_P0Y:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y.nc
@@ -11055,7 +11063,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -11064,7 +11072,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -11073,7 +11081,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2071-2100_P0Y-DJF:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-DJF.nc
@@ -11082,7 +11090,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -11091,7 +11099,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -11100,7 +11108,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2071-2100_P0Y-MAM:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-MAM.nc
@@ -11109,7 +11117,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -11118,7 +11126,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -11127,7 +11135,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2071-2100_P0Y-JJA:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-JJA.nc
@@ -11136,7 +11144,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct10_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct10_Sfc_LatLon0.86_P0Y-SON.nc
@@ -11145,7 +11153,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct50_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct50_Sfc_LatLon0.86_P0Y-SON.nc
@@ -11154,7 +11162,7 @@ layers:
     num_bands: 1
 
   CanDCSU6-SSP585_PrecipAnomaly-Pct90_2071-2100_P0Y-SON:
-    <<: *template_precip_anomaly
+    <<: *template_precip_anomaly_mm
     climate_model: *id_CanDCSU6_rcp
     filepath: scenarios/ssp585
     filename: 2071-2100_ECCC_CanDCSU6-SSP585_PrecipAnomaly-Pct90_Sfc_LatLon0.86_P0Y-SON.nc
