@@ -8,7 +8,6 @@ env:
   GEOMET_CLIMATE_CONFIG: tests/geomet-climate-test.yml
   GEOMET_CLIMATE_DATADIR: tests/data/climate
   GEOMET_CLIMATE_URL: http://localhost:8099/
-  PYTHONPATH: /usr/lib/python3/dist-packages
 
 jobs:
   main:
